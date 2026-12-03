@@ -41,13 +41,13 @@
 <section id="en" lang="en">
 <header>
   <h1>Privacy Policy – Money Tracker</h1>
-  <p class="meta">Last updated 27 November 2026 · Applies to the Android app Money Tracker: Expense Manager (package <code>com.gebril.moneytracker</code>), version 1.1.0 and later, published on Google Play by Mohamed Gerbil.</p>
+  <p class="meta">Last updated 3 December 2026 · Applies to the Android app Money Tracker: Expense Manager (package <code>com.gebril.moneytracker</code>), version 1.1.0 and later, published on Google Play by Mohamed Gerbil.</p>
   <div class="summary">
     <p>In short</p>
     <ul>
       <li>No ads, and the app never reads your phone's advertising ID. We never sell your data or share it for advertising.</li>
       <li>Your transactions, budgets, goals, wallets, gold &amp; silver and zakat settings are stored in your account on Google Firebase so they sync between your devices and survive a phone change.</li>
-      <li>Shared spaces are optional. What you put in a shared space, with your name there, your profile photo if you set one, the space's photo and any receipt photo, is seen by the members of that space. Your personal space is seen by no one else.</li>
+      <li>Shared books are optional. What you put in a shared book, with your name there, your profile photo if you set one, the book's photo and any receipt photo, is seen by the members of that book. Your personal book is seen by no one else.</li>
       <li>Usage statistics are collected to improve the app. They never contain your amounts or notes.</li>
       <li>You can delete your account and all of its data at any time from inside the app.</li>
       <li>We do not ask for your location, contacts, phone number, messages or bank access.</li>
@@ -59,32 +59,32 @@
 <p>You sign in with an e-mail and password, with Google, or as a guest (an anonymous account with no e-mail). We keep your e-mail address and account ID so you can reach your data; with Google sign-in we also receive the name and profile-photo link Google shares. Passwords are handled by Firebase Authentication; we never see them. If a guest later saves their profile to an e-mail or Google account that already exists, the app copies the guest's data into that account (or leaves it behind, your choice) and erases the guest profile.</p>
 
 <h2>2. Your financial data</h2>
-<p>What you enter yourself, such as transactions (amount, category, date, note, wallet), categories, budgets, savings goals, wallets, recurring transactions, your gold and silver pieces (weight, karat, what you paid) and your preferences, is stored in Cloud Firestore under your account (your personal space), where no one else can read it; what you add to a shared space is stored in that space instead (see below). Receipt photos (a Pro feature, available once we switch it on) are compressed on your phone to a small JPEG and uploaded to Firebase Storage, in a folder that only your account can open. The transaction keeps the photo's private link, so the photo is shown wherever that transaction is: to you, and in a shared space to the members who can see that transaction (see below). If you choose a profile photo, or a photo for a shared space you own (once we switch photos on), it is cut to a small square JPEG on your phone and uploaded to the same private folder; its link is kept on your account and, in each shared space you are in, on your place there, so the members of that space see it. We do not connect to your bank accounts and do not read bank messages.</p>
-<p><strong>Shared spaces (optional).</strong> Beside your personal space you can create shared spaces, for example for your family, a trip or a business (creating one needs Pro), or join someone else's with an invite code (free). Each space is a separate book in Cloud Firestore, with its own transactions, categories, budgets, bills and recurring transactions, goals, wallets and gold &amp; silver. Inside a space:</p>
+<p>What you enter yourself, such as transactions (amount, category, date, note, wallet), categories, budgets, savings goals, wallets, recurring transactions, your gold and silver pieces (weight, karat, what you paid) and your preferences, is stored in Cloud Firestore under your account (your personal book), where no one else can read it; what you add to a shared book is stored in that book instead (see below). Receipt photos (a Pro feature, available once we switch it on) are compressed on your phone to a small JPEG and uploaded to Firebase Storage, in a folder that only your account can open. The transaction keeps the photo's private link, so the photo is shown wherever that transaction is: to you, and in a shared book to the members who can see that transaction (see below). If you choose a profile photo, or a photo for a shared book you own (once we switch photos on), it is cut to a small square JPEG on your phone and uploaded to the same private folder; its link is kept on your account and, in each shared book you are in, on your place there, so the members of that book see it. We do not connect to your bank accounts and do not read bank messages.</p>
+<p><strong>Shared books (optional).</strong> Beside your personal book you can create shared books, for example for your family, a trip or a business (creating one needs Pro), or join someone else's with an invite code (free). Each book is kept separately in Cloud Firestore, with its own transactions, categories, budgets, bills and recurring transactions, goals, wallets and gold &amp; silver. Inside a book:</p>
 <ul>
-  <li>All members see the space's name and the name and role (owner, full access or limited access) of every member. Your name there is the one you type when you create or join the space; the app suggests your Google name and you can change it. Your e-mail address is never shown to them.</li>
-  <li>The owner and members with full access see and change everything in the space, including who added each transaction and its receipt photo.</li>
-  <li>A member with limited access sees only the transactions they added themselves (with their receipt photos), plus the space's categories and wallets to file them under.</li>
+  <li>All members see the book's name and the name and role (owner, full access or limited access) of every member. Your name there is the one you type when you create or join the book; the app suggests your Google name and you can change it. Your e-mail address is never shown to them.</li>
+  <li>The owner and members with full access see and change everything in the book, including who added each transaction and its receipt photo.</li>
+  <li>A member with limited access sees only the transactions they added themselves (with their receipt photos), plus the book's categories and wallets to file them under.</li>
 </ul>
-<p>An invite code works once, for one person, within 7 days; with it we store the space and role it is for, who made it and who used it. The space also stores the date until which its owner's Pro runs, which every member's app reads: after that date the space can be read but not changed until the owner renews. If you leave a space, what you added stays there for the others; when the owner deletes a space, everything in it is deleted for everyone. Your personal space is never seen by anyone else. Anything you add to a shared space can be seen, and copied (for example in a screenshot), by its members, so invite only people you trust.</p>
+<p>An invite code works once, for one person, within 7 days; with it we store the book and role it is for, who made it and who used it. The book also stores the date until which its owner's Pro runs, which every member's app reads: after that date the book can be read but not changed until the owner renews. If you leave a book, what you added stays there for the others; when the owner deletes a book, everything in it is deleted for everyone. Your personal book is never seen by anyone else. Anything you add to a shared book can be seen, and copied (for example in a screenshot), by its members, so invite only people you trust.</p>
 <p><strong>Zakat calculator.</strong> What you type there (money, trade goods, debts, gold and silver weights) is used on your phone for the calculation; only the school and nisab you chose, the reminder switches and your zakat date are saved, on the phone.</p>
 
 <h2>3. What stays on your phone</h2>
-<p>Your language, theme, number and date formats, the space the app shows, your app-lock PIN (stored as a one-way hash that cannot be reversed), reminder settings, your streak and the times you usually add entries (to pick the daily reminder's time), the zakat settings above, the latest gold and silver prices, and the balance summary shown by the home-screen widgets are saved on your device only. Bill reminders, the daily reminder, the weekly summary and the zakat reminders are local notifications created by your phone; none of them goes through our servers.</p>
+<p>Your language, theme, number and date formats, the book the app shows, your app-lock PIN (stored as a one-way hash that cannot be reversed), reminder settings, your streak and the times you usually add entries (to pick the daily reminder's time), the zakat settings above, the latest gold and silver prices, and the balance summary shown by the home-screen widgets are saved on your device only. Bill reminders, the daily reminder, the weekly summary and the zakat reminders are local notifications created by your phone; none of them goes through our servers.</p>
 
 <h2>4. Permissions</h2>
 <ul>
   <li><strong>Internet:</strong> for syncing and the services below.</li>
   <li><strong>Biometrics:</strong> only to unlock the app lock; your fingerprint never leaves your phone and we never see it.</li>
   <li><strong>Notifications and run at start-up:</strong> to show reminders on time, even after the phone restarts. Each reminder has its own switch in the app, and the phone's settings can turn them all off.</li>
-  <li><strong>Photos and camera:</strong> the app has no photo-library permission. When you attach a receipt or choose a profile or space photo, Android's own photo picker or camera opens and only the picture you choose reaches the app.</li>
+  <li><strong>Photos and camera:</strong> the app has no photo-library permission. When you attach a receipt or choose a profile or book photo, Android's own photo picker or camera opens and only the picture you choose reaches the app.</li>
 </ul>
 
 <h2>5. Usage and crash data</h2>
 <table>
   <thead><tr><th>Data</th><th>What it is</th><th>Why</th><th>Processed by</th></tr></thead>
   <tbody>
-    <tr><td>App activity</td><td>Which screens and features are used, and how (listed under this table). Never your amounts, notes, or the names of people, spaces, wallets or categories.</td><td>To see which features matter and improve the app</td><td>Google Analytics for Firebase</td></tr>
+    <tr><td>App activity</td><td>Which screens and features are used, and how (listed under this table). Never your amounts, notes, or the names of people, books, wallets or categories.</td><td>To see which features matter and improve the app</td><td>Google Analytics for Firebase</td></tr>
     <tr><td>Crash reports</td><td>Stack traces and diagnostics when the app crashes or freezes: device model, Android version, app version, free memory at that moment.</td><td>To find and fix crashes</td><td>Firebase Crashlytics</td></tr>
     <tr><td>Identifiers</td><td>Your Money Tracker account ID, a random Firebase installation ID and a random RevenueCat customer ID. We show no ads and never read the advertising ID.</td><td>To keep your data and your Pro purchase with your account</td><td>Google Firebase, RevenueCat</td></tr>
     <tr><td>Purchase history</td><td>Whether your account owns Money Tracker Pro: the product, dates and the Google Play transaction reference. Google Play handles the payment; we never see your card or bank details.</td><td>To unlock Pro and restore it on a new phone</td><td>RevenueCat, Google Play Billing</td></tr>
@@ -97,16 +97,16 @@
 <ul>
   <li>The screens and features you open, and events such as opening the Pro screen or saving a transaction.</li>
   <li>How features are used: how long adding an entry takes and whether it was saved or closed without saving (only whether something was typed, never what), the look you chose for your home-screen widgets, and whether a gold or silver piece has a price or a date (never the price or the date itself).</li>
-  <li>Shared spaces: how many you are in, your role in the one on screen, and when you switch between them.</li>
+  <li>Shared books: how many you are in, your role in the one on screen, and when you switch between them.</li>
   <li>On how many days a week you open the app, and the app's removal from your phone (recorded by Google Analytics on its own).</li>
   <li>Your app settings: language, theme, formats, currency and what lists show.</li>
   <li>The week you installed the app and where the install came from (the Google Play install referrer, for example a link from one of our other apps or a link someone shared with you).</li>
   <li>If you choose to answer them, two optional questions the app asks once: what you use it for and how you found it.</li>
 </ul>
-<p class="note">Google also estimates an approximate region from a masked IP address for its statistics; we never receive your precise location. Gold and silver prices and exchange rates (Gold &amp; silver, the zakat calculator) are downloaded from two public services, gold-api.com and ExchangeRate-API (open.er-api.com). The request carries nothing about you or your account; like any website, these services see the network address your phone connects from. Links you share from the app (a transaction picture, the app itself, an invite to a space) open our page <bdi>aligebril.github.io/get/mt</bdi>, which sends whoever taps them to the right app store; it may count the tap with Google Analytics (only which kind of link and which kind of phone). An invite code never passes through that page: it travels only in the message you send.</p>
+<p class="note">Google also estimates an approximate region from a masked IP address for its statistics; we never receive your precise location. Gold and silver prices and exchange rates (Gold &amp; silver, the zakat calculator) are downloaded from two public services, gold-api.com and ExchangeRate-API (open.er-api.com). The request carries nothing about you or your account; like any website, these services see the network address your phone connects from. Links you share from the app (a transaction picture, the app itself, an invite to a book) open our page <bdi>aligebril.github.io/get/mt</bdi>, which sends whoever taps them to the right app store; it may count the tap with Google Analytics (only which kind of link and which kind of phone). An invite code never passes through that page: it travels only in the message you send.</p>
 
 <h2>6. Subscriptions and purchases</h2>
-<p>Payments are made through Google Play; we never see your card details. We use RevenueCat to check your Pro subscription, so it receives your in-app account ID and your purchase history from Google Play (product, date and status). Pro belongs to your Money Tracker account, so it works on any phone where you sign in to the same account. Joining a shared space is free; creating one needs Pro, and a space stays open for changes while its owner's Pro runs.</p>
+<p>Payments are made through Google Play; we never see your card details. We use RevenueCat to check your Pro subscription, so it receives your in-app account ID and your purchase history from Google Play (product, date and status). Pro belongs to your Money Tracker account, so it works on any phone where you sign in to the same account. Joining a shared book is free; creating one needs Pro, and a book stays open for changes while its owner's Pro runs.</p>
 
 <h2>7. Who processes the data</h2>
 <p>Google (Firebase Authentication, Cloud Firestore, Storage, Analytics, Crashlytics, Remote Config and App Check, the Google Play Integrity API, and Google Play Billing; see <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>) and RevenueCat (purchase management; see the <a href="https://www.revenuecat.com/privacy">RevenueCat privacy policy</a>) process the data above on our behalf, under their terms and security measures. Their servers may be located outside your country. We do not sell data, we do not share it with advertisers or business partners, and the app contains no advertising. We would disclose data only if required to do so by law.</p>
@@ -115,9 +115,9 @@
 <h2>8. How long data is kept</h2>
 <ul>
   <li>Account and financial data: as long as your account exists; deleted when you delete the account.</li>
-  <li>Shared spaces: as long as the space exists. When its owner deletes it, or deletes their account, everything in it is deleted. When you delete your account, what you added to the spaces you are still in is deleted with it; what you added to a space you had already left stays there until its owner deletes the space.</li>
-  <li>Receipt photos: deleted when you remove the photo or delete its transaction yourself, and all of them when you delete your account. A photo whose transaction another member deleted, or whose space was deleted, is no longer shown in the app and stays in your private folder until you delete your account.</li>
-  <li>Profile and space photos: replaced when you choose a new one, deleted when you remove them, and all of them when you delete your account.</li>
+  <li>Shared books: as long as the book exists. When its owner deletes it, or deletes their account, everything in it is deleted. When you delete your account, what you added to the books you are still in is deleted with it; what you added to a book you had already left stays there until its owner deletes the book.</li>
+  <li>Receipt photos: deleted when you remove the photo or delete its transaction yourself, and all of them when you delete your account. A photo whose transaction another member deleted, or whose book was deleted, is no longer shown in the app and stays in your private folder until you delete your account.</li>
+  <li>Profile and book photos: replaced when you choose a new one, deleted when you remove them, and all of them when you delete your account.</li>
   <li>Usage statistics: up to 14 months at Google, then only as aggregated totals.</li>
   <li>Crash reports: about 90 days.</li>
   <li>Purchase records: kept by Google Play and RevenueCat for billing, refunds and taxes under their own policies, also after the account is deleted.</li>
@@ -126,12 +126,12 @@
 </ul>
 
 <h2>9. Security</h2>
-<p>All data is sent over encrypted connections (HTTPS), and Firebase security rules let each user read and change only their own data and, as far as their role allows, the shared spaces they belong to. Receipt photos sit in each user's own Storage folder and are reached only through the private link saved with their transaction.</p>
+<p>All data is sent over encrypted connections (HTTPS), and Firebase security rules let each user read and change only their own data and, as far as their role allows, the shared books they belong to. Receipt photos sit in each user's own Storage folder and are reached only through the private link saved with their transaction.</p>
 
 <h2>10. Your choices and rights</h2>
 <ul>
-  <li><strong>Delete your account:</strong> Settings › Account › Delete account deletes your transactions, categories, budgets, goals, wallets, recurring transactions, gold &amp; silver, receipt photos, your profile photo and the photos of spaces you own, and feedback, the shared spaces you own with everything in them, and what you added to the spaces you are in, then the account itself. Without the app: <a href="money-tracker-delete-account.html">how to delete your account</a>.</li>
-  <li><strong>Shared spaces:</strong> leave one from Settings › Account › Spaces; there the owner can also remove a member, change their role or delete the space.</li>
+  <li><strong>Delete your account:</strong> Settings › Account › Delete account deletes your transactions, categories, budgets, goals, wallets, recurring transactions, gold &amp; silver, receipt photos, your profile photo and the photos of books you own, and feedback, the shared books you own with everything in them, and what you added to the books you are in, then the account itself. Without the app: <a href="money-tracker-delete-account.html">how to delete your account</a>.</li>
+  <li><strong>Shared books:</strong> leave one from Settings › Account › Books; there the owner can also remove a member, change their role or delete the book.</li>
   <li>Deleting the account does not cancel a Pro subscription: cancel it in Google Play › Payments &amp; subscriptions › Subscriptions.</li>
   <li><strong>Usage statistics:</strong> there is no switch for them in the app. For any request about them, write to <a href="mailto:support.gebril@gmail.com">support.gebril@gmail.com</a>.</li>
   <li><strong>Export your data:</strong> from the Export screen (PDF, Excel or CSV).</li>
@@ -140,7 +140,7 @@
 <p>We handle requests in line with applicable law, including Egypt's Personal Data Protection Law (Law No. 151 of 2020) and, for users in the European Economic Area, the United Kingdom and Switzerland, your rights of access, correction, deletion and objection under the GDPR and the UK GDPR.</p>
 
 <h2>11. Children</h2>
-<p>Money Tracker is not directed to children under 13, and we do not knowingly collect personal information from them. A child invited to a shared space with limited access sees there only what they add themselves; the owner can remove them from the space at any time, and the owner or a member with full access can delete anything they added. If you believe a child has sent us personal information, contact us and we will delete it.</p>
+<p>Money Tracker is not directed to children under 13, and we do not knowingly collect personal information from them. A child invited to a shared book with limited access sees there only what they add themselves; the owner can remove them from the book at any time, and the owner or a member with full access can delete anything they added. If you believe a child has sent us personal information, contact us and we will delete it.</p>
 
 <h2>12. Changes to this policy</h2>
 <p>When this policy changes, the new version is published on this page with a new date at the top. Changes that affect you are also mentioned in the app's update notes.</p>
