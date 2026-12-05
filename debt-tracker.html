@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Privacy policy for the Debt Tracker Android app: what is stored in your account, what stays on your phone, what the app sends, who processes it, and how to delete everything.">
+<title>Privacy Policy – Debt Tracker</title>
+<style>
+  :root { --bg:#fbfbfa; --surface:#f2f4f3; --line:#e1e5e3; --text:#1d2422; --muted:#5b6662; --link:#1f6f5c; --accent:#2f8a73; --radius:14px; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#131716; --surface:#1b2120; --line:#2a3331; --text:#e6ebe9; --muted:#9aa6a2; --link:#7fcfb8; --accent:#7fcfb8; } }
+  * { box-sizing:border-box; }
+  html { -webkit-text-size-adjust:100%; scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; font-size:16px; line-height:1.7; }
+  main { max-width:720px; margin:0 auto; padding:48px 22px 80px; }
+  header { margin-bottom:8px; }
+  .app { display:inline-block; color:var(--accent); font-weight:600; font-size:.875rem; letter-spacing:.06em; text-transform:uppercase; margin:0 0 10px; }
+  h1 { font-size:1.875rem; line-height:1.25; font-weight:700; margin:0 0 10px; letter-spacing:-0.015em; }
+  .meta { color:var(--muted); font-size:.9375rem; margin:0; }
+  .meta code { font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size:.875em; }
+  .summary { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:18px 22px; margin:28px 0 0; }
+  .summary p { margin:0 0 8px; font-weight:600; }
+  .summary ul { margin:0; padding-inline-start:20px; }
+  .summary li { margin:5px 0; }
+  details.toc { margin:20px 0 0; border:1px solid var(--line); border-radius:var(--radius); padding:12px 22px; }
+  details.toc summary { cursor:pointer; font-weight:600; color:var(--muted); }
+  details.toc ol { margin:10px 0 4px; padding-inline-start:22px; columns:2; column-gap:28px; }
+  details.toc li { margin:3px 0; break-inside:avoid; }
+  @media (max-width:560px) { details.toc ol { columns:1; } }
+  h2 { font-size:1.1875rem; font-weight:700; margin:44px 0 12px; line-height:1.35; scroll-margin-top:16px; }
+  h3 { font-size:1rem; font-weight:600; margin:22px 0 8px; }
+  p { margin:0 0 14px; }
+  a { color:var(--link); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px; }
+  strong { font-weight:600; }
+  ul { padding-inline-start:22px; margin:0 0 14px; }
+  li { margin:6px 0; }
+  .table { overflow-x:auto; margin:4px 0 16px; }
+  table { width:100%; border-collapse:collapse; font-size:.9375rem; }
+  th, td { text-align:start; vertical-align:top; padding:11px 10px; border-bottom:1px solid var(--line); }
+  th { font-weight:600; color:var(--muted); font-size:.8125rem; text-transform:uppercase; letter-spacing:.04em; padding-top:0; }
+  td:first-child { font-weight:600; min-width:120px; }
+  tr:last-child td { border-bottom:none; }
+  .note { color:var(--muted); font-size:.9375rem; }
+  footer { margin-top:56px; padding-top:18px; border-top:1px solid var(--line); color:var(--muted); font-size:.9375rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p class="app">Debt Tracker</p>
+  <h1>Privacy Policy</h1>
+  <p class="meta">Last updated 5 December 2026 · Applies to the Android app Debt Tracker: Money Manager (package <code>com.gebril.debttracker</code>), version 1.0.0 and later, published on Google Play by Gebril.</p>
+  <div class="summary">
+    <p>In short</p>
+    <ul>
+      <li>No ads, and the app never reads your phone's advertising ID. We never sell your data or share it for advertising.</li>
+      <li>Your books, customers, suppliers and entries are stored in your account on Google Firebase, so they sync between your devices and survive a phone change.</li>
+      <li>We never contact your customers. Reminders and statements are sent by you, from your phone, through the app you choose.</li>
+      <li>Your contacts are read only if you choose to import them, and only the ones you pick are saved.</li>
+      <li>A book you share is seen only by the people you invite to it.</li>
+      <li>Usage statistics are collected to improve the app. They never contain names, phone numbers, notes or exact amounts.</li>
+      <li>You can delete your account and all of its data at any time from inside the app.</li>
+    </ul>
+  </div>
+  <details class="toc">
+    <summary>On this page</summary>
+    <ol>
+      <li><a href="#account">Your account</a></li>
+      <li><a href="#books">Your books</a></li>
+      <li><a href="#shared">Shared books</a></li>
+      <li><a href="#people">The people you record</a></li>
+      <li><a href="#contacts">Contacts</a></li>
+      <li><a href="#messages">Messages and statements</a></li>
+      <li><a href="#phone">What stays on your phone</a></li>
+      <li><a href="#permissions">Permissions</a></li>
+      <li><a href="#usage">Usage and crash data</a></li>
+      <li><a href="#purchases">Subscriptions and purchases</a></li>
+      <li><a href="#processors">Who processes the data</a></li>
+      <li><a href="#retention">How long data is kept</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#rights">Your choices and rights</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#changes">Changes and contact</a></li>
+    </ol>
+  </details>
+</header>
+
+<h2 id="account">1. Your account</h2>
+<p>You sign in with an e-mail address and password, with Google, or as a guest (an anonymous account with no e-mail). We keep your e-mail address and account ID so you can reach your data. With Google sign-in, Firebase Authentication also keeps the name and profile-photo link that Google shares; the app does not use them. Passwords are handled by Firebase Authentication, and we never see them.</p>
+<p>A guest can later save their data to an e-mail or Google account. If that account already exists, you choose whether to take what you added as a guest into it or leave it behind; either way the guest profile is then erased.</p>
+
+<h2 id="books">2. Your books</h2>
+<p>What you enter yourself is stored in Cloud Firestore under your account. No other user can read it, except the people you share a book with (section 3).</p>
+<ul>
+  <li><strong>Books:</strong> name and currency; the business profile if you fill it in (business name, owner's name, phone, e-mail, address, and the payment details you choose to show on statements and reminders); and defaults such as payment terms and credit limits.</li>
+  <li><strong>Customers and suppliers:</strong> name, and the phone number, e-mail, address, area, tags and notes you add; the language for their messages; opening balance, credit limit, payment terms, the grade you set yourself, and promises to pay.</li>
+  <li><strong>Entries:</strong> amount, direction (you gave or you got), date, due date and instalments, payment method, details, a reference (such as an invoice number), the calculation you typed for the amount, a tag, and a note. Each entry also keeps the account that added it and the one that last changed it.</li>
+  <li><strong>Plans and cheques:</strong> instalment plans and recurring charges, and post-dated cheques (amount, due date, number, bank, note and whether it was cashed or bounced).</li>
+  <li><strong>Reminder history:</strong> who was reminded, through which channel, with which message template, when, and whether you started it from a reminder notification. We never store the message text.</li>
+</ul>
+<p>Credit grades, forecasts and tips are worked out on your phone from this data. We do not connect to your bank accounts, and the app never moves money.</p>
+<p><strong>Photos.</strong> If you attach a receipt photo to an entry (a Pro feature) or give a customer a picture, it is made small on your phone (a compressed JPEG, without the location or other details the camera stores in a photo) and uploaded to Firebase Storage, into the folder of the book it belongs to. The entry or customer keeps the photo's private link. Only the book's owner and the people it is shared with can open that folder.</p>
+
+<h2 id="shared">3. Shared books</h2>
+<p>Sharing a book is optional. The book's owner needs Pro to share it; joining a book is free. If you invite someone to a book:</p>
+<ul>
+  <li>They see everything in it (its name and business profile, customers and suppliers, entries, photos, plans, cheques and reminder history) and can add and change customers, suppliers and entries, but not the book's settings.</li>
+  <li>Everyone in the book sees the others' names and roles (owner or full access). Each name is the one that person typed when creating or joining the book, or the one in the business profile. Nobody's e-mail address is shown.</li>
+  <li>Every change, deletion, restore and move of an entry is kept with the book: who made it, when, and what each changed field held before and after (side, amount, date, due date, payment method, details, note and reference), so everyone in the book can see what changed.</li>
+  <li>The book keeps who is in it and when they joined. An invite code works once, for one person, within 7 days; with it we store the book it opens, who made it, when it expires and who used it.</li>
+  <li>The book stores the date until which its owner's Pro runs. After that date the others can still look at the book but cannot change it until the owner renews.</li>
+</ul>
+<p>Anyone in a book can copy what they see there, as with anything shown on a screen, so invite only people you trust. If you leave a book or are removed from it, what you recorded there stays in it for the others.</p>
+
+<h2 id="people">4. The people you record</h2>
+<p>Your customers and suppliers do not use the app; you add their details. You are therefore responsible for having a legitimate reason to record them (such as a business relationship or a debt between you) and for following the laws of your country when you do, including telling them where the law requires it. We store these details only on your behalf, use them only to run your books, never contact the people in them, and never sell or share them. If one of them asks to see or delete their data, the request goes to you as the owner of the book, and we can help you carry it out.</p>
+
+<h2 id="contacts">5. Contacts</h2>
+<ul>
+  <li>Picking one contact needs no permission: Android gives the app only the name and number of the contact you pick.</li>
+  <li>The contacts permission is asked for only when you choose to import several contacts. The app then reads the names and numbers of the contacts that have a phone number, to show you the list on your phone. Only the ones you select are saved as customers or suppliers; the rest never leave your phone. You can withdraw the permission at any time in your phone's settings.</li>
+</ul>
+
+<h2 id="messages">6. Messages and statements</h2>
+<p>The app writes a reminder in your customer's language and opens it in WhatsApp, your SMS app, your e-mail app or another app you pick from Android's share menu, and you send it. The app never sends messages by itself and never reads your messages. Statements and reports (PDF, image, Excel or CSV) are created on your phone, and you share them through Android's share menu with the app you choose. What you send is then handled by that app and its own privacy policy.</p>
+
+<h2 id="phone">7. What stays on your phone</h2>
+<p>Your language, theme, number and date formats, your app-lock PIN (stored only as a one-way hash, never as the PIN itself), lock and reminder settings, recent searches, filter and sort choices, the figures the home-screen widget shows (it shows nothing private while the app lock is on), and a copy of your data so the app works offline. Reminders are local notifications created by your phone; none of them goes through our servers.</p>
+
+<h2 id="permissions">8. Permissions</h2>
+<ul>
+  <li><strong>Internet:</strong> for syncing and the services below.</li>
+  <li><strong>Contacts:</strong> only to import customers and suppliers, asked when you import (section 5).</li>
+  <li><strong>Phone calls:</strong> only so that Call rings the customer at once, asked the first time you tap Call. Without it, your phone's dialer opens with the number. The app never reads your calls or your call log.</li>
+  <li><strong>Notifications and run at start-up:</strong> to show reminders on time, even after the phone restarts. Asked when you turn on your first reminder; you can turn them off in the app or in your phone's settings.</li>
+  <li><strong>Biometrics:</strong> only to unlock the app lock. Your fingerprint never leaves your phone, and we never see it.</li>
+  <li><strong>Photos and camera:</strong> the app has no permission to your photo library. When you attach a receipt or give a customer a picture, Android's own photo picker or camera app opens, and only the picture you choose reaches the app.</li>
+</ul>
+<p>The app does not ask for your location, messages, call log or files.</p>
+
+<h2 id="usage">9. Usage and crash data</h2>
+<div class="table">
+<table>
+  <thead><tr><th>Data</th><th>What it is</th><th>Why</th><th>Processed by</th></tr></thead>
+  <tbody>
+    <tr><td>App activity</td><td>Which screens and features are used, and how (listed below this table). Never names, phone numbers, e-mail addresses, notes, search terms or exact amounts.</td><td>To see which features matter and improve the app</td><td>Google Analytics for Firebase</td></tr>
+    <tr><td>Crash reports</td><td>Technical details when the app crashes: the error trace, device model, Android version and app version.</td><td>To find and fix crashes</td><td>Firebase Crashlytics</td></tr>
+    <tr><td>Identifiers</td><td>Your Debt Tracker account ID, a random app-instance ID and a random RevenueCat customer ID. We show no ads and never read the advertising ID.</td><td>To keep your data and your Pro purchase with your account</td><td>Google Firebase, RevenueCat</td></tr>
+    <tr><td>Region and language</td><td>Your phone's language and country, the app version and similar technical details, sent when the app fetches its remote settings.</td><td>To switch features on or off without an update, by region where needed</td><td>Firebase Remote Config</td></tr>
+    <tr><td>App integrity</td><td>A short-lived token from Google Play saying the request comes from the genuine app on a genuine Android device. It contains no personal data.</td><td>To protect your data and our servers from copies of the app and automated abuse</td><td>Firebase App Check with the Google Play Integrity API</td></tr>
+    <tr><td>Feedback</td><td>If you send feedback from the app: your text and its type, with the app version, Android version, device model, app language, phone language, whether you have Pro, and your account ID.</td><td>To answer you and improve the app</td><td>Google Firebase</td></tr>
+  </tbody>
+</table>
+</div>
+<p><strong>App activity includes:</strong></p>
+<ul>
+  <li>The screens you open and events such as adding an entry, sending a reminder or sharing a statement, with details like the entry's side and payment method and a rough amount range (for example 100–999), never the amount itself.</li>
+  <li>Which buttons and rows you tap, by a fixed name and their place on the screen, never what you typed: to find the buttons nobody needs and the ones in the wrong place.</li>
+  <li>On how many days a week you open the app, and its removal from your phone (recorded by Google Analytics on its own).</li>
+  <li>Your app settings (language, theme, formats, currency, the kind of app lock, simple mode), how many books and customers you have in ranges (for example 10–49), and how many home-screen widgets you placed.</li>
+  <li>The week you installed the app and where the install came from (Google Play's install referrer, for example a link someone shared from the app or one of our other apps).</li>
+  <li>If you choose to answer them, two optional questions the app asks once: what you use it for and how you found it, each answered from a fixed list.</li>
+</ul>
+<p>There is no switch for usage statistics in the app; for any request about them, write to us (section 16). Google Analytics also estimates an approximate region (country or city) from your device's IP address; we never receive your precise location. Usage statistics are used only to understand how the app is used and to improve it, never for advertising.</p>
+
+<h2 id="purchases">10. Subscriptions and purchases</h2>
+<p>Payments are made through Google Play; we never see your card or bank details. We use RevenueCat to check your Pro subscription, so it receives your in-app account ID, your purchase history from Google Play (product, date and status) and technical details such as the app version. Pro belongs to your Debt Tracker account, so it works on any phone where you sign in to that account. If the Google Play account on your phone already paid for Pro while you were signed in to another Debt Tracker account, the app asks you first; if you agree, Pro moves to the account you are using now and the other one goes back to free.</p>
+
+<h2 id="processors">11. Who processes the data</h2>
+<p>Google (Firebase Authentication, Cloud Firestore, Cloud Storage, Analytics, Crashlytics, Remote Config and App Check, the Google Play Integrity API and Google Play Billing; see <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> and <a href="https://policies.google.com/privacy">Google's privacy policy</a>) and RevenueCat (purchase management; see the <a href="https://www.revenuecat.com/privacy">RevenueCat privacy policy</a>) process the data above on our behalf, under their terms and security measures. Their servers may be located outside your country. We do not sell data, we do not share it with advertisers or business partners, and the app contains no advertising. We would disclose data only if the law required it.</p>
+<p>The app also uses Google Play for in-app reviews and update checks, and opens Google Play when you tap one of our other apps. Those are governed by Google's privacy policy.</p>
+
+<h2 id="retention">12. How long data is kept</h2>
+<ul>
+  <li><strong>Account and books:</strong> as long as your account exists; all deleted when you delete the account.</li>
+  <li><strong>Deleted entries:</strong> stay in Recently deleted for 30 days so you can restore them, then leave the app; they stay stored in your account until you delete the account or ask us to erase them. A customer, supplier or book with nothing ever recorded in it is deleted for good; one with history is only archived and can be brought back.</li>
+  <li><strong>Photos:</strong> replaced when you choose a new one, deleted when you remove it or delete the customer it belongs to, and all of them when you delete your account. A deleted entry keeps its receipt, as the entry itself is kept (above).</li>
+  <li><strong>Shared books:</strong> your place in a book goes when you leave it, are removed or delete your account. What you recorded there, with its photos and change history, stays in the owner's book until the owner deletes it or their account. Invites are deleted with the account of whoever made them.</li>
+  <li><strong>Usage statistics:</strong> up to 14 months at Google, then deleted automatically.</li>
+  <li><strong>Crash reports:</strong> about 90 days.</li>
+  <li><strong>Feedback you send:</strong> until you delete your account.</li>
+  <li><strong>Purchase records:</strong> kept by Google Play and RevenueCat for billing, refunds and taxes under their own policies, also after the account is deleted.</li>
+  <li><strong>Guest profiles:</strong> erased with all their data when you sign out of them, since they can never be opened again. If you uninstall the app or clear its data without signing out, the guest profile can no longer be opened and its data stays on our servers, so sign out of a guest profile before you uninstall.</li>
+  <li>If you e-mail us, we keep your message and address only to answer you.</li>
+</ul>
+
+<h2 id="security">13. Security</h2>
+<p>All data is sent over encrypted connections (HTTPS) and stored encrypted on Google's servers. Firebase security rules let each user read and change only their own data, and the people in a shared book only what is in that book; photos are kept in each book's own folder under the same rule. You can also lock the app with a PIN or fingerprint, and with Pro hide its content in the recent-apps screen and block screenshots.</p>
+
+<h2 id="rights">14. Your choices and rights</h2>
+<ul>
+  <li><strong>Delete your account:</strong> Settings › Account › Delete account. This deletes your books with everything in them (customers, suppliers, entries, plans, cheques, reminder history, change history, receipts and customers' pictures), the books you share, your feedback and your invites, and your place in the books others shared with you, then the account itself. What you recorded in someone else's book stays in their book. Without the app: <a href="debt-tracker-delete-account.html">how to delete your account</a>.</li>
+  <li><strong>Shared books:</strong> leave a book, or as its owner remove someone or stop sharing, from the book's sharing settings in the app.</li>
+  <li>Deleting the account does not cancel a Pro subscription: cancel it in Google Play › Payments &amp; subscriptions › Subscriptions.</li>
+  <li><strong>Correct your data:</strong> edit any book, customer, supplier or entry in the app at any time.</li>
+  <li><strong>A copy of your data:</strong> a statement for any customer (PDF or image), reports in PDF, Excel or CSV (Pro), or a copy from us by e-mail.</li>
+  <li>For any question or request about your data (access, correction, deletion, portability or objection): <a href="mailto:support.gebril@gmail.com">support.gebril@gmail.com</a>. We reply within 30 days.</li>
+</ul>
+<p>We handle requests in line with applicable law, including Egypt's Personal Data Protection Law (Law No. 151 of 2020). If you are in the European Economic Area, the United Kingdom or Switzerland, we process your data to provide what you ask of the app (your account, books and purchases) and, for our legitimate interest, usage statistics, crash reports and security; you may also complain to your data protection authority. If you are in California, we do not sell your personal information or share it for targeted advertising, and you may ask to know, correct or delete it without any discrimination.</p>
+
+<h2 id="children">15. Children</h2>
+<p>Debt Tracker is meant for adults and is not directed to children. We do not knowingly collect personal information from children under 13 (or the higher age your local law sets). If you believe a child has sent us personal information, contact us and we will delete it.</p>
+
+<h2 id="changes">16. Changes and contact</h2>
+<p>When this policy changes, the new version is published on this page with a new date at the top. Changes that affect you are also mentioned in the app's update notes.</p>
+<p>Gebril · <a href="mailto:support.gebril@gmail.com">support.gebril@gmail.com</a></p>
+
+<footer>
+  <p>Debt Tracker is developed independently and sold through Google Play. · <a href="debt-tracker-delete-account.html">Delete your account</a> · <a href="index.html">All apps</a></p>
+</footer>
+</main>
+</body>
+</html>
